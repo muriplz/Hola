@@ -1,8 +1,8 @@
 {
   "Group": "dev.muriplz",
-  "Name": "ExamplePlugin",
+  "Name": "Hola",
   "Version": "1.0",
-  "Description": "Your plugin description here.",
+  "Description": "Greeting players since launch!.",
   "Authors": [
     {
       "Name": "MuriPlz",
